@@ -1,1 +1,35 @@
-Welcome to the King wiki!
+:img: wiki
+
+image::{img}https://dl.dropboxusercontent.com/s/yn0rl4kbv06vwjf/KING%20%281%29.png?dl=0[align="center", height="150", float=right]
+
+
+Welcome to the lettuce wiki! You can find topics in the sidebar on the right.
+
+[[quick-navigation]]
+== Quick navigation
+
+[width="99%",options="header",]
+|====
+|Overview |Getting started |Downloads |Technical Documentation
+
+|image:{img}/assets/lightbulb-o_969696_64.png[link="About-Lettuce",align="center"]
+|image:{img}/assets/fighter-jet_969696_64.png[link="Getting-started",align="center"] 
+|image:{img}/assets/cloud-download_969696_64.png[link="Download",align="center"] 
+|image:{img}/assets/book_969696_64.png[link="Technical-Documentation",align="center"]
+
+|link:About-Lettuce[About lettuce]
+|link:Getting-started[Getting-started]
+|link:Download[Download]
+|link:Technical-Documentation[Technical Documentation]
+
+|Introducing lettuce - why it's built and what it does 
+|How to contribute 
+|A step-by-step guide to use lettuce 
+|Detailed technical documentation on lettuce
+
+|====
+
+Lettuce is a scalable thread-safe Redis client providing link:Basic-usage[synchronous],
+link:Asynchronous-Connections[asynchronous] and link:Reactive-API[reactive] APIs. Multiple threads may share one connection if they avoid blocking and transactional operations such as `BLPOP` and `MULTI`/`EXEC`.
+Multiple connections are efficiently managed by the excellent https://github.com/netty/netty[netty] NIO
+framework. Support for advanced Redis features such as Sentinel, Cluster, and Redis data models is included.
